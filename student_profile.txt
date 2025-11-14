@@ -1,0 +1,12 @@
+----------------------------------------
+        STUDENT PROFILE SYSTEM          
+----------------------------------------
+Name:            sneha thakran
+Roll No:         2501060124
+Course:          bca ai & ds
+University:      kr mangalam university
+City:            gurugram
+Age:             18.0
+Hobby:           listening to music
+----------------------------------------
+Welcome to Python Programming !
